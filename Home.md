@@ -1,1 +1,12 @@
 Aici voi enumera părțile din procesul de dezvoltare software:
+* User stories, backlog creation: Backlog-ul se poate vedea [aici](https://github.com/CristianSimion5/mds-maps/projects/2).
+* UML: To Do
+* Source control: tot proiectul se află pe github, commit-urile și branch-urile se pot vedea pe [pagina principală](https://github.com/CristianSimion5/mds-maps).
+* Teste Automate: în [folder-ul](https://github.com/CristianSimion5/mds-maps/tree/master/MindYourWay/app/src/test/java/com/example/mindyourway) definit de Android Studio.
+* Bug reporting: issue-urile [#21](https://github.com/CristianSimion5/mds-maps/issues/21) și [#31](https://github.com/CristianSimion5/mds-maps/issues/31).
+* Folosirea unui Build Tool: am folosit [Gradle](https://gradle.org/) din cadrul Android Studio.
+* Refactoring, Code Standards: pentru refactoring: în [acest commit](https://github.com/CristianSimion5/mds-maps/commit/6e3ce7b4d5e83f28381d42f650cf65c11baab5d5) s-a creat o clasă de bază din care au fost extinse regiunile din București. Pentru Code Standards am urmat [ghidul de la Google](https://google.github.io/styleguide/javaguide.html).
+* Design Patterns: Aplicațiile Android sunt strâns legate de Model-view-controller. În cazul nostru am avut:
+    * Model - clasa User
+    * View - Layout-ul Aplicației
+    * Control - Activitățile Aplicației
