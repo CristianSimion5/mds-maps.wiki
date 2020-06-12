@@ -1,1 +1,1 @@
-Welcome to the mds-maps wiki!
+Aici voi enumera părțile din procesul de dezvoltare software:
