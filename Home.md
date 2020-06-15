@@ -1,5 +1,5 @@
 Aici voi enumera părțile din procesul de dezvoltare software:
-* User stories, backlog creation: Backlog-ul se poate vedea [aici](https://github.com/CristianSimion5/mds-maps/projects/2).
+* User stories, backlog creation: [[User Stories|User Stories]], Backlog-ul se poate vedea [aici](https://github.com/CristianSimion5/mds-maps/projects/2).
 * UML: To Do
 * Source control: tot proiectul se află pe github, commit-urile și branch-urile se pot vedea pe [pagina principală](https://github.com/CristianSimion5/mds-maps).
 * Teste Automate: în [folder-ul de teste](https://github.com/CristianSimion5/mds-maps/tree/master/MindYourWay/app/src/test/java/com/example/mindyourway) definit de Android Studio.
